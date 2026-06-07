@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BuahKu Debug - HP Asli",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "deviceId": "RR8W6031KJJ",
+      "program": "lib/main.dart",
+      "preLaunchTask": "BuahKu Prepare HP Asli",
+      "toolArgs": [
+        "--dart-define",
+        "API_BASE_URL=http://127.0.0.1:8000/api"
+      ]
+    },
+    {
+      "name": "BuahKu Debug - Emulator",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "deviceId": "emulator-5554",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define",
+        "API_BASE_URL=http://10.0.2.2:8000/api"
+      ]
+    },
+    {
+      "name": "BuahKu Profile - HP Asli",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "deviceId": "RR8W6031KJJ",
+      "program": "lib/main.dart",
+      "preLaunchTask": "BuahKu Prepare HP Asli",
+      "toolArgs": [
+        "--dart-define",
+        "API_BASE_URL=http://127.0.0.1:8000/api"
+      ]
+    },
+    {
+      "name": "BuahKu Profile - Emulator",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "deviceId": "emulator-5554",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define",
+        "API_BASE_URL=http://10.0.2.2:8000/api"
+      ]
+    }
+  ]
+}

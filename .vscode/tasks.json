@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "BuahKu ADB Reverse - HP Asli",
+      "type": "shell",
+      "command": "adb",
+      "args": [
+        "-s",
+        "RR8W6031KJJ",
+        "reverse",
+        "tcp:8000",
+        "tcp:8000"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "BuahKu ADB Reverse Reverb - HP Asli",
+      "type": "shell",
+      "command": "adb",
+      "args": [
+        "-s",
+        "RR8W6031KJJ",
+        "reverse",
+        "tcp:8080",
+        "tcp:8080"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "BuahKu Prepare HP Asli",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "BuahKu ADB Reverse - HP Asli",
+        "BuahKu ADB Reverse Reverb - HP Asli"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
